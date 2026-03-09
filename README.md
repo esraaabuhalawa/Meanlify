@@ -64,10 +64,8 @@ A modern responsive website built with **HTML**, **CSS**, and **JavaScript**, fe
 
 ## 🎬 Live Demo
 
-Check out the live version here: [Live Demo](https://your-live-demo-link.com)  
+Check out the live version here: [Live Demo](https://esraaabuhalawa.github.io/Meanlify/)  
 
-![Mealify Demo GIF](screenshots/demo.gif)  
-*Example of light/dark mode toggle, mobile menu, and slider animations.*
 
 
 ## ⚙️ How to Use
